@@ -1,0 +1,27 @@
+Final Project 3 representative run
+
+Build:
+make
+
+Tests:
+make tests
+All CS210 end-to-end tests passed.
+
+Sample interaction:
+1 -> Library
+Output: Library: Building, open 8:00-22:00
+
+2 -> Student Center -> Library
+Output: Shortest route (7 minutes): Student Center -> Engineering Building -> Library
+
+3 -> Complete final project, week 15, priority High
+Output: Task added: Complete final project
+
+4
+Output: Week 15 | High | Complete final project
+
+5 -> Tutoring request
+Output: Processed request: Tutoring request
+
+6
+Output: Last task action undone.
